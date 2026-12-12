@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1. Module 1 : In this particular module, we implemented the callgemini() function. We ensured that the API keys were stored only in .env and were not pushed to github.Token counts are read from responses and a maximum of 3 tries are allowed, with the waiting time increasing after each try.
 2.
 3.
-4.
-5.
+4. Module 1 : A maximum of 3 tries are provided, with the waiting times increasing between each try.If it still fails, an apology message is displayed saying that the model could not be reached. 
+5. Module 1 : Only made - up or hard coded data is passed to the module. Sensitive data such API keys are never passed. 
 6.
-7.
-8.
+7. Module 1 : The amount of tokens consumed and the time required is given with each response.LangSmith shows the cost.
+8. Module 1 : In this Module, the major objective achieved was to build the callgemini() function. This enabled us to communicate with the chatbot. The tokens used as well as time required for a particular question is shown in the response. Maximum of 3 attempts are allowed in case of failure, and if it still fails then an apology message is shown.
