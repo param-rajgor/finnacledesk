@@ -1,6 +1,6 @@
 # Guide state - Module 1
 
-**Current stage:** Finish (Deploy phase)
+**Current stage:** Complete
 
 ## Stages completed
 - [x] Start
@@ -8,6 +8,7 @@
 - [x] Execution plan
 - [x] Code generation plan
 - [x] Code and test run
+- [x] Finish
 
-## Stages remaining
-- [ ] Finish
+## Module 1 complete
+Committed as: facba1d "Module 1: the Gemini call"

@@ -130,3 +130,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Student said:** "Please make sure guide-docs/guide-state.md and audit.md are up to date. Then run git add -A and check the staged files for keys with this one command, which prints file names only: git grep --cached -lE "AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_". Never open or search .env. If the command lists no files, show me the staged files, then commit with the message "Module 1: the Gemini call"."
 **Done:** Implemented call_gemini() function (59 lines). All tests pass: pytest 6/6, ask.py shows real token counts (44 input, 40 output, 84 total), check.py 7/7 passed. Code review confirms @traceable unchanged, API key secure, token counts accurate.
 **Decision:** Moving to Finish stage. Will update guide-state.md and audit.md, stage files, check for keys, and commit.
+
+## Finish, 2026-12-12T09:29:18Z
+**Student said:** (continuing from previous message)
+**Done:** Updated guide-state.md and audit.md. Staged 8 files (1 modified, 7 new). Key check found no API keys in staged files (exit code 1 means no matches, which is correct). Committed with message "Module 1: the Gemini call". Working tree clean.
+**Decision:** Module 1 complete.
