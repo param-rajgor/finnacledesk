@@ -36,12 +36,16 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1. Module 1 : In this particular module, we implemented the callgemini() function. We ensured that the API keys were stored only in .env and were not pushed to github.Token counts are read from responses and a maximum of 3 tries are allowed, with the waiting time increasing after each try.
+Module 3A : In this module, we implemented an MCP server. MCP server is used by an agent to connect to other data sources and resouces to extract information and work on the query.
 2. Module 2 : The response quotes a Rule ID from the handbook which can be crosschecked. If a particular Rule ID is not present, it shows a polite error message depicting the same. This is how we know that the AI's answer is right.
-3.
+3. Module 3A : The agent is not allowed to accept any request without an employee-ID. This prevents impersonation and data breach.No inputs are taken.
 4. Module 1 : A maximum of 3 tries are provided, with the waiting times increasing between each try.If it still fails, an apology message is displayed saying that the model could not be reached. 
 5. Module 1 : Only made - up or hard coded data is passed to the module. Sensitive data such API keys are never passed. 
+Module 3A : Only made up employee data and records goes to the module, no API keys. 
 6. Module 2 : The handbook search uses the Data structures. Vectors are compared by cosine similarity and Retrieval Augmented Generation is used.The best K (top k) are kept. It correlates matching words and uses cosine similarity to give optimal answer.
 7. Module 1 : The amount of tokens consumed and the time required is given with each response.LangSmith shows the cost.
+Module 2 : It costs fetching the rule ID from the handbook and crosschecking whether it is correct.
+Module 3A : It costs fetching the employee IDs. No inputs are taken.
 8. Module 1 : In this Module, the major objective achieved was to build the callgemini() function. This enabled us to communicate with the chatbot. The tokens used as well as time required for a particular question is shown in the response. Maximum of 3 attempts are allowed in case of failure, and if it still fails then an apology message is shown.
-
 Module 2 : In this module, we implemented a RAG(Retrieval Augmented Generation) system.The handbook is embedded using the ChromaDB. Similar vectors are compared using cosine similarity.Three functions were built to implement the same.
+Module 3A : An MCP server was implemented. MCP enables an agent to use external resouces for answering a query. Only the finnacle_mcp_server/server.py file was modified. No inputs are taken 
