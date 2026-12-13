@@ -42,7 +42,7 @@ Module 3A : In this module, we implemented an MCP server. MCP server is used by 
 4. Module 1 : A maximum of 3 tries are provided, with the waiting times increasing between each try.If it still fails, an apology message is displayed saying that the model could not be reached. 
 5. Module 1 : Only made - up or hard coded data is passed to the module. Sensitive data such API keys are never passed. 
 Module 3A : Only made up employee data and records goes to the module, no API keys. 
-6. Module 2 : The handbook search uses the Data structures. Vectors are compared by cosine similarity and Retrieval Augmented Generation is used.The best K (top k) are kept. It correlates matching words and uses cosine similarity to give optimal answer.
+6. Module 2 : The handbook search uses the Data structures. Vectors are compared by cosine similarity and Retrieval Augmented Generation is used.The best K (top k) are kept. It correlates matching words and uses cosine similarity to give optimal answer.Rule IDS are also checked.
 7. Module 1 : The amount of tokens consumed and the time required is given with each response.LangSmith shows the cost.
 Module 2 : It costs fetching the rule ID from the handbook and crosschecking whether it is correct.
 Module 3A : It costs fetching the employee IDs. No inputs are taken.
