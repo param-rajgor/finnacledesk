@@ -49,6 +49,7 @@ Module 3B : I used a LangGraph (with both models and tools) to manage the flow o
 7. Module 1 : The amount of tokens consumed and the time required is given with each response.LangSmith shows the cost.
 Module 2 : It costs fetching the rule ID from the handbook and crosschecking whether it is correct.
 Module 3A : It costs fetching the employee IDs. No inputs are taken.
+Module 3b : Typically two (or more) AI calls are used to answer a question. The first call identifies which AI is to be used. This AI then collects data. Finally another call is made to create the response. All AI responses are combined. So this module is more expensive than Module 2. If a response is declined then no cost is incurred as the call does not reach Gemini.
 8. Module 1 : In this Module, the major objective achieved was to build the callgemini() function. This enabled us to communicate with the chatbot. The tokens used as well as time required for a particular question is shown in the response. Maximum of 3 attempts are allowed in case of failure, and if it still fails then an apology message is shown.
 Module 2 : In this module, we implemented a RAG(Retrieval Augmented Generation) system.The handbook is embedded using the ChromaDB. Similar vectors are compared using cosine similarity.Three functions were built to implement the same.
 Module 3A : An MCP server was implemented. MCP enables an agent to use external resouces for answering a query. Only the finnacle_mcp_server/server.py file was modified. No inputs are taken 
