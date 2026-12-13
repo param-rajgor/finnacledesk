@@ -37,15 +37,19 @@ For each question, write two or three sentences in your own words, with one real
 
 1. Module 1 : In this particular module, we implemented the callgemini() function. We ensured that the API keys were stored only in .env and were not pushed to github.Token counts are read from responses and a maximum of 3 tries are allowed, with the waiting time increasing after each try.
 Module 3A : In this module, we implemented an MCP server. MCP server is used by an agent to connect to other data sources and resouces to extract information and work on the query.
+Module 3B : A chat interface, back-end, handle method and set of MCP tools are used along with an AI created using LangGraph. The AI determines when to invoke tools and when to reply – always maintaining a well organised process.
 2. Module 2 : The response quotes a Rule ID from the handbook which can be crosschecked. If a particular Rule ID is not present, it shows a polite error message depicting the same. This is how we know that the AI's answer is right.
 3. Module 3A : The agent is not allowed to accept any request without an employee-ID. This prevents impersonation and data breach.No inputs are taken.
+Module 3B : An agent is unable to view another employees claims. I have created a check which prevents AI being called for requests involving another employees details – these are automatically rejected. Additionally I restricted the number of AI calls to 4 to avoid infinite looping.
 4. Module 1 : A maximum of 3 tries are provided, with the waiting times increasing between each try.If it still fails, an apology message is displayed saying that the model could not be reached. 
 5. Module 1 : Only made - up or hard coded data is passed to the module. Sensitive data such API keys are never passed. 
 Module 3A : Only made up employee data and records goes to the module, no API keys. 
 6. Module 2 : The handbook search uses the Data structures. Vectors are compared by cosine similarity and Retrieval Augmented Generation is used.The best K (top k) are kept. It correlates matching words and uses cosine similarity to give optimal answer.Rule IDS are also checked.
+Module 3B : I used a LangGraph (with both models and tools) to manage the flow of an agent. Pattern matching was also used to recognise other people’s employee numbers (prior to making any AI calls) so restricting access to only authorised users.
 7. Module 1 : The amount of tokens consumed and the time required is given with each response.LangSmith shows the cost.
 Module 2 : It costs fetching the rule ID from the handbook and crosschecking whether it is correct.
 Module 3A : It costs fetching the employee IDs. No inputs are taken.
 8. Module 1 : In this Module, the major objective achieved was to build the callgemini() function. This enabled us to communicate with the chatbot. The tokens used as well as time required for a particular question is shown in the response. Maximum of 3 attempts are allowed in case of failure, and if it still fails then an apology message is shown.
 Module 2 : In this module, we implemented a RAG(Retrieval Augmented Generation) system.The handbook is embedded using the ChromaDB. Similar vectors are compared using cosine similarity.Three functions were built to implement the same.
 Module 3A : An MCP server was implemented. MCP enables an agent to use external resouces for answering a query. Only the finnacle_mcp_server/server.py file was modified. No inputs are taken 
+Module 3B : In module 3b I created both a guard and an AI agent (using Kiro and LangGraph). I then verified that the system successfully prevented unauthorised access and terminated the AI agent following 4 AI calls.
