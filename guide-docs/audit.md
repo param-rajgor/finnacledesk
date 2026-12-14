@@ -109,3 +109,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Done:** Updated guide-state.md to Finish stage; preparing for commit.
 **Decision:** Staging files and checking for keys before commit.
 
+## Finish Complete, 2026-12-14T06:31:33Z
+**Student said:** (commit completed)
+**Done:** Key check passed (no keys found in staged files); committed 8 files with message "Module 6: evals in CI"; working tree clean.
+**Decision:** Module 6 complete.
+
