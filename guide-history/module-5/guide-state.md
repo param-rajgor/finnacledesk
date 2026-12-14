@@ -1,6 +1,6 @@
 # G.U.I.D.E. State: Module 5
 
-**Current stage:** Finish
+**Current stage:** Complete
 
 **Stages done:**
 - Start
@@ -8,3 +8,4 @@
 - Execution plan
 - Code generation plan
 - Code and test run
+- Finish
